@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-US" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:image" content="https://thanhpikachu-design.github.io/split-ledger-privacy/assets/og_banner_1200x630.png">
+  <meta name="description" content="How SplitLedger handles bills, receipt images and shared expenses.">
+  <title>Privacy policy</title>
+  <link rel="icon" href="../assets/mark.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      setupSplitLedgerPage(navigator.languages, direction => {
+        document.documentElement.dir = direction;
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../index.html"><img src="../assets/mark.png" width="38" height="38" alt="">SplitLedger</a>
+    <div class="language" hidden>
+      <label id="language-label" for="language">Language</label>
+      <select id="language" autocomplete="off"></select>
+    </div>
+  </header>
+  <main data-page="privacy">
+    <h1 id="headline">Privacy policy</h1>
+    <article class="article" id="body">
+      <p>SplitLedger keeps your participant names, bills and group expenses on your device. You can remove individual records or clear app data in Android settings. Changes and removals of group entries may remain in a local history so you can undo and review them. Deleting the entire group also removes its history.</p>
+      <p>Receipt recognition happens on your device. The app reads a receipt photo when you choose it or take one for scanning. An image you selected from your gallery remains in your gallery.</p>
+      <p>When you share a breakdown, Android opens an app you choose. That app and the people you send it to can keep a copy.</p>
+      <p>Version 1.0 has no SplitLedger account, advertising or Firebase. Contact us if you have a question about how your data is handled.</p>
+    </article>
+  </main>
+  <footer>
+    <a id="cross-page" href="../index.html">Home</a>
+    <a id="support" href="mailto:thanhnm0001@gmail.com" aria-label="Contact support by email" dir="ltr">thanhnm0001@gmail.com</a>
+    <a href="tel:+85252405972" dir="ltr">+852 5240 5972</a>
+  </footer>
+</body>
+</html>
