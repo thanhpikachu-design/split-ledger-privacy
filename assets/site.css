@@ -80,3 +80,7 @@ a:focus-visible, select:focus-visible { outline: 3px solid var(--focus); outline
   .hero { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .mark { inline-size: min(72%, 15rem); justify-self: start; }
 }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-block-start: 1.5rem; }
+.store-btn { display: inline-flex; align-items: center; gap: .45rem; padding: .72rem 1.35rem; border-radius: .75rem; background: var(--accent); color: var(--canvas); font-weight: 750; text-decoration: none; }
+.test-btn { display: inline-flex; align-items: center; gap: .45rem; padding: .72rem 1.2rem; border-radius: .75rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-weight: 650; text-decoration: none; }
+.store-btn:hover, .test-btn:hover { opacity: .92; }
